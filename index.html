@@ -9,21 +9,30 @@
   <meta property="og:title" content="Guía Vistas Marinas Barbate | Playas, gastronomía y planes">
   <meta property="og:description" content="Recomendaciones locales para huéspedes alojados junto al paseo marítimo de Barbate.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/favicon.svg">
+  <meta property="og:url" content="https://ramonmorillo.es/pisobarbate/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Vistas Marinas Barbate">
+  <meta property="og:image" content="https://ramonmorillo.es/pisobarbate/assets/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Guía Vistas Marinas Barbate: playas, atún rojo y planes junto al mar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ramonmorillo.es/pisobarbate/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="alternate" hreflang="es" href="?lang=es">
-  <link rel="alternate" hreflang="en" href="?lang=en">
-  <link rel="alternate" hreflang="de" href="?lang=de">
-  <link rel="alternate" hreflang="fr" href="?lang=fr">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="apple-touch-icon" href="assets/icono-180.png">
+  <link rel="preload" href="assets/fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="alternate" hreflang="es" href="https://ramonmorillo.es/pisobarbate/?lang=es">
+  <link rel="alternate" hreflang="en" href="https://ramonmorillo.es/pisobarbate/?lang=en">
+  <link rel="alternate" hreflang="de" href="https://ramonmorillo.es/pisobarbate/?lang=de">
+  <link rel="alternate" hreflang="fr" href="https://ramonmorillo.es/pisobarbate/?lang=fr">
+  <link rel="alternate" hreflang="x-default" href="https://ramonmorillo.es/pisobarbate/">
+  <link rel="stylesheet" href="styles.css?v=20261230">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LodgingBusiness",
     "name": "Vistas Marinas Barbate",
+    "url": "https://ramonmorillo.es/pisobarbate/",
     "description": "Alojamiento turístico junto al paseo marítimo de Barbate con terraza privada y guía local para huéspedes.",
     "containedInPlace": {"@type": "City", "name": "Barbate"},
     "amenityFeature": [
@@ -58,14 +67,16 @@
         <a href="#playas">Playas</a>
         <a href="#gastronomia">Comer</a>
         <a href="#escapadas">Escapadas</a>
+        <a href="#rutas">Rutas</a>
         <a href="#piso">El piso</a>
+        <a href="#servicios">Emergencias</a>
       </div>
     </nav>
   </header>
 
   <main id="contenido">
     <section class="hero section" aria-labelledby="hero-title">
-      <div class="hero-bg" role="img" aria-label="Terraza imaginada frente al mar en Barbate"></div>
+      <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-content container">
         <p class="eyebrow">Recomendaciones locales para huéspedes alojados junto al paseo marítimo</p>
         <h1 id="hero-title">Tu guía local para descubrir Barbate desde primera línea</h1>
@@ -89,6 +100,7 @@
           <li>Restaurantes y supermercados cerca</li>
           <li>Ideal para moverse andando por Barbate</li>
         </ul>
+        <a class="btn primary" id="baseBooking" href="#piso" target="_blank" rel="noopener">Fotos, disponibilidad y reservas</a>
       </aside>
     </section>
 
@@ -131,11 +143,13 @@
         <h2 id="today-title">¿Qué te apetece hacer hoy?</h2>
         <p>Filtra por tipo de plan o busca por palabra clave. Guarda favoritos para tenerlos a mano durante tu estancia.</p>
       </div>
-      <div class="recommendation" id="dailyRecommendation" aria-live="polite"></div>
+      <div class="recommendation" id="dailyRecommendation"></div>
+      <div class="link-panel" id="favoritesPanel" hidden><strong>★ <span id="favoritesTitle">Tus favoritos</span></strong><div class="link-chips" id="favoritesLinks"></div></div>
       <div class="tools-panel" aria-label="Buscador y filtros">
         <label class="search-box" for="siteSearch"><span>Buscar en la guía</span><input id="siteSearch" type="search" placeholder="Ej. atún, sin coche, atardecer, niños..."></label>
         <div class="filter-chips" id="filterChips" role="group" aria-label="Filtros por tipo de plan"></div>
       </div>
+      <div class="link-panel" id="searchResults" hidden><strong id="searchTitle">También en la guía</strong><div class="link-chips" id="searchLinks"></div></div>
       <div class="cards-grid" id="plansGrid"></div>
       <p class="empty-state" id="emptyState" hidden>No hay resultados con esos filtros. Prueba con “playa”, “sin coche” o “gastronomía”.</p>
     </section>
@@ -159,15 +173,7 @@
         <p class="eyebrow">Plan según el viento</p>
         <h2 id="wind-title">Si sopla levante o poniente</h2>
         <p>En la Costa de la Luz el viento puede cambiar mucho la experiencia. Antes de elegir playa, conviene mirar previsión. Si hay mucho viento, puede ser mejor elegir pueblos, gastronomía, rutas cortas o planes urbanos.</p>
-        <a class="btn primary external-link" id="windLink" href="#" target="_blank" rel="noopener">Consultar viento antes de salir</a>
-      </div>
-      <div class="wind-embed" aria-label="Previsión de viento en Windfinder">
-        <iframe
-          title="Windfinder - previsión de viento"
-          src="https://es.windfinder.com/#3/49.5042/9.5421/spot"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        ></iframe>
+        <a class="btn primary" id="windLink" href="https://es.windfinder.com/forecast/barbate" target="_blank" rel="noopener">Consultar viento antes de salir</a>
       </div>
       <div class="cards-grid compact" id="windGrid"></div>
     </section>
@@ -232,21 +238,22 @@
     <section class="section practical container" id="piso" aria-labelledby="apartment-title">
       <div class="section-heading"><p class="eyebrow">Información práctica</p><h2 id="apartment-title">Información útil del alojamiento</h2></div>
       <div class="info-grid" id="apartmentInfoGrid"></div>
+      <p><a class="btn primary" id="bookingLink" href="https://tusereno.es/" target="_blank" rel="noopener">Disponibilidad y reservas</a></p>
       <div class="highlight-card">
         <h3>Qué hacer antes de salir</h3>
-        <ul><li>Revisa que no olvidas objetos personales.</li><li>Apaga luces, climatización y pequeños electrodomésticos.</li><li>Saca la basura según las indicaciones completadas por el anfitrión.</li><li>Deja llaves/código según instrucciones del portal del huésped.</li></ul>
+        <ul><li>Revisa que no olvidas objetos personales.</li><li>Apaga luces, climatización y pequeños electrodomésticos.</li><li>Saca la basura según las indicaciones del portal del huésped.</li><li>Cierra y deja el piso como se indica en el portal del huésped.</li></ul>
       </div>
     </section>
 
     <section class="section emergency container" id="servicios" aria-labelledby="emergency-title">
       <div class="section-heading"><p class="eyebrow">Por si lo necesitas</p><h2 id="emergency-title">Emergencias y servicios</h2><p class="alert">En caso de urgencia médica o emergencia, llama directamente al <strong>112</strong>.</p></div>
-      <div class="cards-grid compact" id="emergencyGrid"></div>
+      <div class="cards-grid compact stack" id="emergencyGrid"></div>
     </section>
 
     <section class="section seasons container" id="temporada" aria-labelledby="season-title">
       <div class="section-heading"><p class="eyebrow">Cada época tiene su ritmo</p><h2 id="season-title">Barbate según la temporada</h2></div>
       <div class="cards-grid compact" id="seasonGrid"></div>
-      <div class="highlight-card"><h3>Eventos editables</h3><p>Semana Gastronómica del Atún · Ferias · Mercadillos · Actividades culturales. Completa fechas, enlaces y horarios cuando estén confirmados.</p></div>
+      <div class="highlight-card"><h3>Eventos y fiestas</h3><p>Semana del atún, ferias, mercadillos y actividades culturales: las fechas cambian cada año. Consulta el calendario oficial antes de viajar.</p><a class="btn" id="eventsLink" href="https://www.turismobarbate.es/que-hacer/boletin-de-actividades-semanal/eventos" target="_blank" rel="noopener">Ver agenda de Barbate</a></div>
     </section>
 
     <section class="section tips container" id="consejos" aria-labelledby="tips-title">
@@ -258,13 +265,15 @@
 
   <footer class="footer">
     <div class="container footer-grid">
-      <div><h2>Guía Vistas Marinas Barbate</h2><p>Guía creada para huéspedes alojados en nuestro piso turístico junto al paseo marítimo de Barbate.</p><p id="footerContact">Contacto: <a href="https://tusereno.es/" target="_blank" rel="noopener">https://tusereno.es/</a></p></div>
+      <div><h2>Guía Vistas Marinas Barbate</h2><p>Guía creada para huéspedes alojados en nuestro piso turístico junto al paseo marítimo de Barbate.</p><p id="footerContact">Contacto: <a href="mailto:hola@tusereno.es">hola@tusereno.es</a></p></div>
       <nav aria-label="Enlaces rápidos del pie"><a href="#hoy">Qué hacer hoy</a><a href="#playas">Playas</a><a href="#gastronomia">Gastronomía</a><a href="#piso">Información del piso</a><a href="#servicios">Emergencias</a></nav>
       <p class="footer-note">La información puede variar según temporada, clima, disponibilidad y horarios. Recomendamos confirmar reservas y horarios antes de desplazarte.</p>
+      <p class="footer-version">v2.0 · 30-12-2026</p>
     </div>
   </footer>
 
   <button class="back-to-top" id="backToTop" type="button" aria-label="Volver arriba">↑</button>
-  <script src="script.js" defer></script>
+  <script src="i18n.js?v=20261230" defer></script>
+  <script src="script.js?v=20261230" defer></script>
 </body>
 </html>
