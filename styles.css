@@ -22,8 +22,8 @@
 .language-switcher{padding:0 2px}
 .nav-toggle{min-width:44px;min-height:44px}
 .card,.timeline-item,.info-item{overflow-wrap:anywhere}
-.base-card .btn{margin-top:16px;width:100%}
 .highlight-card .btn{margin-top:14px}
+.return-card h2{font-size:clamp(1.6rem,3vw,2.4rem);color:var(--atlantic);margin:0 0 10px}.return-card p{margin:0 0 8px}
 .link-panel{background:#fff;border:1px solid rgba(14,58,83,.12);border-radius:var(--radius-sm);padding:14px 16px;margin-bottom:18px;color:var(--atlantic)}
 .link-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .link-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:#edf7f8;color:var(--atlantic);font-weight:700;text-decoration:none}

@@ -13,10 +13,6 @@ const TOURISM_URLS = {
 
 const apartmentInfo = {
   name: "Vistas Marinas Barbate",
-  capacity: "Hasta 5 huéspedes",
-  bedrooms: "2 habitaciones",
-  bathrooms: "1 baño",
-  checkIn: "Desde las 16:00, entrada autónoma con código",
   checkOutDirect: "Hasta las 12:00 si reservas en tusereno.es",
   checkOutPlatform: "Hasta las 11:00 si reservas por plataforma externa",
   // Sin planta ni puerta: la guía es pública. El huésped recibe el dato exacto en su portal.
@@ -34,7 +30,7 @@ const apartmentInfo = {
 const apartmentMoments = ["Desayunar en la terraza", "Bajar andando a la playa", "Comer atún rojo", "Pasear por el paseo marítimo", "Comprar producto local", "Cenar sin coger coche", "Explorar la Costa de la Luz"];
 
 const quickLinks = [
-  ["Playas", "#playas", "Arena, calas y planes familiares"], ["Dónde comer", "#gastronomia", "Atún rojo y cenas cerca"], ["Planes con niños", "#hoy", "Ideas fáciles y sin estrés"], ["Atardeceres", "#especiales", "Trafalgar, Caños y playa"], ["Rutas naturales", "#rutas", "La Breña y marismas"], ["Días de levante", "#viento", "Alternativas con viento"], ["Pueblos cercanos", "#escapadas", "Vejer, Tarifa, Cádiz"], ["Sin coche", "#sin-coche", "Todo andando desde el piso"], ["Servicios útiles", "#servicios", "Emergencias y básicos"], ["Información práctica", "#piso", "Check-in, equipamiento y normas"]
+  ["Playas", "#playas", "Arena, calas y planes familiares"], ["Dónde comer", "#gastronomia", "Atún rojo y cenas cerca"], ["Planes con niños", "#hoy", "Ideas fáciles y sin estrés"], ["Atardeceres", "#especiales", "Trafalgar, Caños y playa"], ["Rutas naturales", "#rutas", "La Breña y marismas"], ["Días de levante", "#viento", "Alternativas con viento"], ["Pueblos cercanos", "#escapadas", "Vejer, Tarifa, Cádiz"], ["Sin coche", "#sin-coche", "Todo andando desde el piso"], ["Servicios útiles", "#servicios", "Emergencias y básicos"], ["Información práctica", "#piso", "WiFi, salida y equipamiento"]
 ];
 
 const plans = [
@@ -303,7 +299,7 @@ function renderStaticContent() {
   $("#seasonGrid").innerHTML = seasons.map(item => `<article class="card"><h3>${t(item.title)}</h3><p>${t(item.text)}</p></article>`).join("");
   $("#hostTips").innerHTML = hostTips.map(tip => `<div class="tip">${t(tip)}</div>`).join("");
   $("#windLink").href = apartmentInfo.windUrl;
-  $("#bookingLink").href = $("#baseBooking").href = apartmentInfo.bookingUrl;
+  $("#bookingLink").href = apartmentInfo.bookingUrl;
   $("#footerContact").innerHTML = `${u("contactEditable")}: <a href="mailto:${apartmentInfo.hostEmail}">${apartmentInfo.hostEmail}</a>${apartmentInfo.registration ? `<br>${u("registration")}: ${apartmentInfo.registration}` : ""}`;
 }
 
@@ -343,7 +339,7 @@ function renderCards() {
 
 function renderApartmentInfo() {
   const info = [
-    ["Dirección", apartmentInfo.address], ["Aparcamiento", apartmentInfo.parking], ["Llegada autónoma", "Instrucciones a través del portal del huésped"], ["Check-in", apartmentInfo.checkIn], ["Check-out reserva directa", apartmentInfo.checkOutDirect], ["Check-out plataforma externa", apartmentInfo.checkOutPlatform], ["Capacidad", apartmentInfo.capacity], ["Habitaciones", apartmentInfo.bedrooms], ["Baño", apartmentInfo.bathrooms], ["Cocina", "Cocina equipada"], ["Climatización", "Aire acondicionado en el salón y ventiladores de techo en los dormitorios"], ["Lavadora", "Incluida"], ["Exterior", "Terraza/patio privados y balcón con vistas laterales a la playa"], ["Ropa de cama y toallas", "Incluidas"], ["Cuna", "Gratis si reservas en tusereno.es y la pides al reservar"], ["Mascotas", "Bajo consulta"], ["Gestión", apartmentInfo.managedBy]
+    ["WiFi", "Disponible en el piso"], ["Climatización", "Aire acondicionado en el salón y ventiladores de techo en los dormitorios"], ["Check-out reserva directa", apartmentInfo.checkOutDirect], ["Check-out plataforma externa", apartmentInfo.checkOutPlatform], ["Dirección", apartmentInfo.address], ["Aparcamiento", apartmentInfo.parking], ["Cocina", "Cocina equipada"], ["Lavadora", "Incluida"], ["Ropa de cama y toallas", "Incluidas"], ["Exterior", "Terraza y patio privados"], ["Gestión", apartmentInfo.managedBy]
   ];
   const cells = info.map(([label, value]) => `<div class="info-item"><strong>${t(label)}</strong><span>${t(value)}</span>${label === "Dirección" ? `<div class="card-actions">${linkButton(apartmentInfo.mapsUrl, u("directions"))}${copyButton(value)}</div>` : ""}</div>`);
   if (apartmentInfo.registration) cells.push(`<div class="info-item"><strong>${u("registration")}</strong><span>${apartmentInfo.registration}</span></div>`);

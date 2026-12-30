@@ -9,6 +9,7 @@
 - Buscador en toda la guía y lista de favoritos visible.
 - Imagen propia al compartir el enlace. Tipografías alojadas en la web: no se pide nada a terceros al abrirla.
 - Dirección pública sin planta ni puerta.
+- Pensada para quien ya está en el piso (QR): información del piso reducida a lo útil allí, sin promesas de vistas al mar, enlace a Sereno solo al final y fuera de los buscadores.
 
 **Revisar** antes de cada verano: teléfonos, restaurantes, enlaces y condiciones de la ficha de Sereno.
 
