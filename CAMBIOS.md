@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## v2.1 · 30-12-2026
+- Pie: autoría, independencia de Sereno, fecha de actualización, aviso legal y privacidad en los cuatro idiomas.
+- Al cambiar algo, actualizar la fecha en `index.html` y en los tres idiomas de `i18n.js` (busca «#updatedLine»).
+
 ## v2.0 · 30-12-2026
 - Móvil: la cabecera ya no se sale de la pantalla, las tarjetas se deslizan en horizontal y la página es mucho más corta.
 - Fuera textos «pendiente de completar», notas internas y botones sin destino.
