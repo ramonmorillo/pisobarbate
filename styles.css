@@ -56,7 +56,7 @@
   .nav-toggle{padding:4px}
   .section{padding:40px 0}
   .section-heading{margin-bottom:18px}
-  .section-heading h2{font-size:1.8rem}
+  .section-heading h2{font-size:1.8rem;hyphens:auto;overflow-wrap:anywhere}
   .hero{padding:36px 0 28px;grid-template-columns:minmax(0,1fr)}
   .hero-content{width:auto;margin-inline:16px}
   .hero h1{font-size:2.2rem;margin-bottom:14px}
