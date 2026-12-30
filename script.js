@@ -189,7 +189,7 @@ const ui = {
     brandSmall: "Barbate junto al mar",
     favoriteAria: name => `Guardar ${name} en favoritos`, maps: "Abrir en Google Maps", call: "Llamar/reservar", callShort: "Llamar", openMap: "Abrir mapa", copyAddress: "Copiar dirección",
     addressCopied: "Dirección copiada", copyError: "No se pudo copiar automáticamente",
-    all: "todos", localTip: "Tip local", why: "Por qué funciona", contactEditable: "Contacto", backTop: "Volver arriba", tourismWeb: "Web oficial",
+    all: "todos", localTip: "Tip local", why: "Por qué funciona", contactEditable: "Dudas sobre tu estancia", backTop: "Volver arriba", tourismWeb: "Web oficial",
     labels: {type:"Tipo", distance:"Distancia", idealFor:"Ideal para", bestTime:"Mejor momento", recommendation:"Recomendación", occupancy:"Ocupación", kids:"Niños", wind:"Viento", whatToOrder:"Qué pedir", duration:"Duración", difficulty:"Dificultad", bestHour:"Mejor hora", see:"Qué ver", recommendedTime:"Tiempo recomendado", suggestedPlan:"Plan sugerido", contact:"Contacto", address:"Dirección"}
   },
   en: {
@@ -200,7 +200,7 @@ const ui = {
     brandSmall: "Barbate by the sea",
     favoriteAria: name => `Save ${name} to favorites`, maps: "Open in Google Maps", call: "Call/book", callShort: "Call", openMap: "Open map", copyAddress: "Copy address",
     addressCopied: "Address copied", copyError: "Could not copy automatically",
-    all: "all", localTip: "Local tip", why: "Why it works", contactEditable: "Contact", backTop: "Back to top", tourismWeb: "Official website",
+    all: "all", localTip: "Local tip", why: "Why it works", contactEditable: "Questions about your stay", backTop: "Back to top", tourismWeb: "Official website",
     labels: {type:"Type", distance:"Distance", idealFor:"Best for", bestTime:"Best time", recommendation:"Recommendation", occupancy:"Crowds", kids:"Children", wind:"Wind", whatToOrder:"What to order", duration:"Duration", difficulty:"Difficulty", bestHour:"Best time", see:"What to see", recommendedTime:"Recommended time", suggestedPlan:"Suggested plan", contact:"Contact", address:"Address"}
   },
   de: {
@@ -211,7 +211,7 @@ const ui = {
     brandSmall: "Barbate am Meer",
     favoriteAria: name => `${name} als Favorit speichern`, maps: "In Google Maps öffnen", call: "Anrufen/reservieren", callShort: "Anrufen", openMap: "Karte öffnen", copyAddress: "Adresse kopieren",
     addressCopied: "Adresse kopiert", copyError: "Automatisches Kopieren nicht möglich",
-    all: "alle", localTip: "Lokaler Tipp", why: "Warum es passt", contactEditable: "Kontakt", backTop: "Nach oben", tourismWeb: "Offizielle Website",
+    all: "alle", localTip: "Lokaler Tipp", why: "Warum es passt", contactEditable: "Fragen zum Aufenthalt", backTop: "Nach oben", tourismWeb: "Offizielle Website",
     labels: {type:"Art", distance:"Entfernung", idealFor:"Ideal für", bestTime:"Beste Zeit", recommendation:"Empfehlung", occupancy:"Auslastung", kids:"Kinder", wind:"Wind", whatToOrder:"Was bestellen", duration:"Dauer", difficulty:"Schwierigkeit", bestHour:"Beste Uhrzeit", see:"Was sehen", recommendedTime:"Empfohlene Zeit", suggestedPlan:"Planvorschlag", contact:"Kontakt", address:"Adresse"}
   },
   fr: {
@@ -222,7 +222,7 @@ const ui = {
     brandSmall: "Barbate au bord de la mer",
     favoriteAria: name => `Enregistrer ${name} dans les favoris`, maps: "Ouvrir dans Google Maps", call: "Appeler/réserver", callShort: "Appeler", openMap: "Ouvrir la carte", copyAddress: "Copier l’adresse",
     addressCopied: "Adresse copiée", copyError: "Copie automatique impossible",
-    all: "tous", localTip: "Conseil local", why: "Pourquoi ça marche", contactEditable: "Contact", backTop: "Retour en haut", tourismWeb: "Site officiel",
+    all: "tous", localTip: "Conseil local", why: "Pourquoi ça marche", contactEditable: "Questions sur votre séjour", backTop: "Retour en haut", tourismWeb: "Site officiel",
     labels: {type:"Type", distance:"Distance", idealFor:"Idéal pour", bestTime:"Meilleur moment", recommendation:"Recommandation", occupancy:"Fréquentation", kids:"Enfants", wind:"Vent", whatToOrder:"Que commander", duration:"Durée", difficulty:"Difficulté", bestHour:"Meilleure heure", see:"À voir", recommendedTime:"Temps conseillé", suggestedPlan:"Plan suggéré", contact:"Contact", address:"Adresse"}
   }
 };

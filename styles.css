@@ -33,7 +33,12 @@
 .map-button{min-height:52px;align-items:center}
 .footer a{padding:9px 0;margin:0}
 .footer p a{display:inline-block}
-.footer-version{color:#b9cfd8;font-size:.8rem;margin:0}
+.footer-version{color:#b9cfd8;font-size:.85rem;margin:0}
+.footer-legal{border-top:1px solid rgba(255,255,255,.22);margin-top:26px;padding-top:20px;font-size:.92rem;color:#dce8ea}
+.footer-legal>p{margin:0 0 8px;max-width:820px}
+.footer-legal summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:#fff;text-decoration:underline;text-underline-offset:4px}
+.footer-legal details p{margin:0 0 12px;max-width:820px}
+.footer-legal details a{display:inline;padding:0;text-decoration:underline}
 .swipe-hint{display:none}
 :focus-visible{outline:3px solid var(--sea);outline-offset:2px}
 
